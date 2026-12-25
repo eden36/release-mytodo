@@ -1,11 +1,11 @@
 {
-  "version": "1.2.2",
-  "android_url": "https://github.com/eden36/release-mytodo/releases/download/v1.2.2/my-todo-android-v1.2.2.apk",
-  "android_sha256": "60235adb107a782bd3cbff1eeb6381d3c48f192f0e1c6caec041b31148502636",
-  "windows_url": "https://github.com/eden36/release-mytodo/releases/download/v1.2.2/my-todo-windows-v1.2.2-setup.exe",
-  "windows_sha256": "277b496d595db073eb42f4c8549a76700393834453d50a0bdff845afa3c172d2",
+  "version": "1.2.3",
+  "android_url": "https://github.com/eden36/release-mytodo/releases/download/v1.2.3/my-todo-android-v1.2.3.apk",
+  "android_sha256": "684c6d649dc27be2eef104f04576ae6185e734ffb168e3004db3d3786e255e48",
+  "windows_url": "https://github.com/eden36/release-mytodo/releases/download/v1.2.3/my-todo-windows-v1.2.3-setup.exe",
+  "windows_sha256": "22cd918a5019eef2770c234c688c53ff21c104114e243eac24b06234116ca38b",
   "changelog": "",
-  "released_at": "2026-12-17",
+  "released_at": "2026-12-25",
   "min_supported_version": "1.1.9",
   "force_update_reason": "当前应用版本过低，请更新后继续使用"
 }
